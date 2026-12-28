@@ -1,0 +1,17 @@
+name: FoliaCourt
+version: 1.0.0
+main: com.court.folia.FoliaCourt
+api-version: '26.3'
+folia-supported: true
+softdepend: [Vault]
+
+commands:
+  court:
+    description: Sue players, manage cases, and issue verdicts
+    usage: /court <sue|list|setroom|summon|fine|close>
+
+permissions:
+  court.use:
+    default: true
+  court.judge:
+    default: op
